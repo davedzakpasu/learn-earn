@@ -1,0 +1,36 @@
+{
+  "name": "@le/api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/main.js",
+  "types": "dist/main.d.ts",
+  "scripts": {
+    "dev": "nest start --watch",
+    "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
+    "build:debug": "tsc -p tsconfig.build.json --listFiles --listEmittedFiles --pretty false",
+    "showconfig": "tsc -p tsconfig.build.json --showConfig",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@le/config": "workspace:*",
+    "@le/types": "workspace:*",
+    "@nestjs/common": "^11.1.6",
+    "@nestjs/config": "^4.0.2",
+    "@nestjs/core": "^11.1.6",
+    "@nestjs/platform-express": "^11.1.6",
+    "@nestjs/typeorm": "^11.0.0",
+    "ioredis": "^5.7.0",
+    "jose": "^5.10.0",
+    "pg": "^8.16.3",
+    "reflect-metadata": "~0.2.2",
+    "typeorm": "^0.3.26",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.10",
+    "@nestjs/schematics": "^11.0.7",
+    "@types/node": "^24.3.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
